@@ -6,6 +6,11 @@ Small Vite app built with HTML, CSS, and vanilla JavaScript. It searches books t
 
 Task document: [Google Drive link](https://drive.google.com/file/d/1RBRcuH-_oAvtjem5Xs0c4NXZ8I38aYyH/view)
 
+## Live Demo
+
+The application is deployed here:  
+https://the-library-jet.vercel.app/
+
 ## How to run the app
 
 Install dependencies:
